@@ -67,24 +67,27 @@ const AboutMe = () => {
                 <div className="grid md:grid-cols-12 mt-9">
                     <div className="md:col-span-5">
                         <p className="text-5xl slide-up-and-fade">
-                            Hi, I&apos;m Tajmirul.
+                            Hi, I&apos;m Sai Krishna Kapa.
                         </p>
                     </div>
                     <div className="md:col-span-7">
                         <div className="text-lg text-muted-foreground max-w-[450px]">
                             <p className="slide-up-and-fade">
-                                I&apos;m a frontend web developer dedicated to
-                                turning ideas into creative solutions. I
-                                specialize in creating seamless and intuitive
-                                user experiences.
+                                I&apos;m a software developer dedicated to
+                                turning ideas into clean, modern, and reliable
+                                web experiences. I build intuitive, user-focused
+                                interfaces using React and Next.js, supported by
+                                solid engineering practices across backend APIs
+                                and cloud-ready systems.
                             </p>
                             <p className="mt-3 slide-up-and-fade">
-                                My approach focuses on creating scalable,
-                                high-performing solutions tailored to both user
-                                needs and business objectives. By prioritizing
+                                My approach centers on crafting scalable,
+                                high-performing solutions that balance user
+                                needs with technical depth. By focusing on
                                 performance, accessibility, and responsiveness,
-                                I strive to deliver experiences that not only
-                                engage users but also drive tangible results.
+                                I aim to deliver experiences that not only feel
+                                seamless but consistently create meaningful,
+                                measurable impact.
                             </p>
                         </div>
                     </div>
